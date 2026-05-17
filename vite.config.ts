@@ -10,6 +10,8 @@ export default defineConfig({
     react(),
     legacy()
   ],
+    base:"it35-c",
+
   test: {
     globals: true,
     environment: 'jsdom',
