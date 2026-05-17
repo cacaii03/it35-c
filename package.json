@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
-    "homepage": "https://github.com/cacaii03/https://github.com/cacaii03/it35-c",
+  "homepage": "https://github.com/cacaii03/https://github.com/cacaii03/it35-c",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
